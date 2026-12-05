@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Team Work</title>
+  <style>
+    :root {
+      --sky: #BFE6FF;
+      --sky-deep: #8CC9F2;
+      --navy: #12335A;
+      --text: #333333;
+      --soft: #F3FAFF;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #fff; color: var(--text); line-height: 1.6; }
+
+    nav { position: sticky; top: 0; z-index: 10; background: #fff; border-bottom: 1px solid var(--sky); text-align: center; padding: 12px 10px; }
+    nav a { color: var(--navy); text-decoration: none; font-weight: bold; margin: 0 14px; }
+    nav a:hover, nav a:focus-visible { text-decoration: underline; outline: none; }
+
+    .hero { background: linear-gradient(135deg, var(--sky), var(--sky-deep)); text-align: center; padding: 90px 20px; }
+    .hero h1 { color: var(--navy); font-size: clamp(30px, 6vw, 52px); margin: 0 0 16px; }
+    .hero p { color: var(--navy); font-size: 20px; max-width: 640px; margin: 0 auto; }
+
+    section { max-width: 960px; margin: 0 auto; padding: 60px 20px; text-align: center; }
+    section.tinted { max-width: none; background: var(--soft); }
+    section.tinted > * { max-width: 960px; margin-left: auto; margin-right: auto; }
+    h2 { color: var(--navy); font-size: 30px; margin: 0 0 20px; }
+    .about-text { max-width: 720px; margin: 0 auto; text-align: right; font-size: 18px; }
+    .about-text p { margin: 0 0 16px; }
+
+    .photos { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+    .photos img { width: 300px; height: auto; max-width: 100%; border-radius: 15px; border: 4px solid var(--sky); }
+
+    video { display: block; margin: 0 auto 24px; width: 100%; max-width: 560px; border-radius: 15px; border: 4px solid var(--sky); background: #000; }
+
+    footer { background: var(--navy); color: var(--sky); text-align: center; padding: 24px 20px; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#photos">Photos</a>
+    <a href="#videos">Videos</a>
+  </nav>
+
+  <!-- الترحيب -->
+  <header class="hero">
+    <h1>Welcome to Team Work's Website!</h1>
+    <p>We're happy to have you here. Explore our work and get to know Team Work.</p>
+  </header>
+
+  <!-- الشرح -->
+  <section id="about" class="about">
+    <h2>About Team Work</h2>
+    <div class="about-text" dir="rtl" lang="ar">
+      <p>
+        نحن فريق <b>Team Work</b> من الطلاب، نعمل معًا على نشر الوعي بالإعاقات التي تظهر في الطفولة.
+        في هذا الموقع نعرض سلسلة مبسطة عن <b>الإعاقة الذهنية</b> و<b>التوحد</b>،
+        بالصور والفيديوهات والمعلومات الأساسية.
+      </p>
+      <p>
+        <b>الإعاقة الذهنية:</b> حالة تؤثر على القدرات العقلية ومهارات الحياة اليومية،
+        وقد يتعلم الأطفال الذين يعانون منها ويفهمون ببطء أكثر من أقرانهم.
+        تنقسم إلى أربع درجات: بسيطة، ومتوسطة، وشديدة، وعميقة.
+        ومن علاماتها المبكرة التأخر في النطق أو الجلوس أو المشي، وصعوبة فهم التعليمات.
+      </p>
+      <p>
+        <b>التوحد:</b> حالة نمائية تؤثر على التواصل الاجتماعي والسلوك واللغة،
+        وتظهر غالبًا في سن مبكرة. وهو ليس مرضًا، بل اختلاف في طريقة التواصل والتفكير.
+        ويحتفل العالم باليوم العالمي للتوحد في 2 أبريل لنشر الوعي ودعم هؤلاء الأطفال.
+      </p>
+      <p>
+        هدفنا أن نفهم هذه الحالات بشكل أفضل، ونبني مجتمعًا أكثر وعيًا وتقبلًا للاختلاف.
+      </p>
+    </div>
+  </section>
+
+  <!-- الصور -->
+  <section id="photos" class="tinted">
+    <h2>Our Photos</h2>
+    <div class="photos">
+      <img src="photo1.jpg" alt="Photo 1">
+      <img src="photo2.jpg" alt="Photo 2">
+      <img src="photo3.jpg" alt="Photo 3">
+      <img src="photo4.jpg" alt="Photo 4">
+      <img src="photo5.jpg" alt="Photo 5">
+      <img src="photo6.jpg" alt="Photo 6">
+      <img src="photo7.jpg" alt="Photo 7">
+    </div>
+  </section>
+
+  <!-- الفيديوهات -->
+  <section id="videos">
+    <h2>Our Videos</h2>
+    <video controls>
+      <source src="video1.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <video controls>
+      <source src="video2.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <footer>
+    &copy; 2026 Team Work. All rights reserved.
+  </footer>
+
+</body>
+</html>
